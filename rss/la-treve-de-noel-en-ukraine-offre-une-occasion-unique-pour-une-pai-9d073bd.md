@@ -1,0 +1,20 @@
+---
+title: "La trêve de Noël en Ukraine offre une \"occasion unique\" pour une paix durable, selon l'UE et cinq pays"
+source: "France 24"
+sourceUrl: "https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre"
+category: europe
+pubDate: "2026-12-24T06:46:15.000Z"
+updatedDate: "2026-12-25T04:31:25.000Z"
+summary: "Premier jour de trêve entre l'Ukraine et la Russie, jeudi, pour les fêtes de fin d'année. Selon le président russe Vladimir Poutine, \"elle est respectée par les deux parties\" malgré quelques \"violations mineures\". L'Union européenne et cinq pays, dont la France, ont, dans un communiqué, appelé à \"un cessez-le-feu total et continu\" jusqu'au 8 janvier. Voici le fil du 24 décembre 2026."
+whyItMatters: ""
+image: /images/international.svg
+imageUrl: "https://s.france24.com/media/display/dc8ada60-ffba-11f1-8a7d-216aed18483f/w:1024/p:16x9/2026-12-24T150414Z-1942246710-RC2BEPA0ZGQ4-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg"
+imageCredit: "France 24"
+sources: [{"name":"France 24","url":"https://www.france24.com/fr/europe/20261224-en-direct-russie-affirme-frappes-drones-ukrainiennes-font-mort-malgr%C3%A9-tr%C3%AAve-no%C3%ABl-cessez-le-feu-guerre","title":"La trêve de Noël en Ukraine offre une \"occasion unique\" pour une paix durable, selon l'UE et cinq pays","pubDate":"2026-12-24T06:46:15.000Z","excerpt":"Premier jour de trêve entre l'Ukraine et la Russie, jeudi, pour les fêtes de fin d'année. Selon le président russe Vladimir Poutine, \"elle est respectée par les deux parties\" malgré quelques \"violations mineures\". L'Union européenne et cinq pays, dont la France, ont, dans un communiqué, appelé à \"un cessez-le-feu total et continu\" jusqu'au 8 janvier. Voici le fil du 24 décembre 2026."},{"name":"RFI","url":"https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme","title":"EN DIRECT: Ukraine: la trêve de Noël «respectée par les deux parties» selon Poutine, Zelensky dénonce des «violations»","pubDate":"2026-12-24T14:04:58.000Z","excerpt":"Le président ukrainien a fait état jeudi 24 décembre d'une situation « calme » dans l'ensemble en Ukraine à l'occasion du cessez-le-feu de Noël entre Moscou et Kiev, entrée en vigueur mercredi soir. Mais Volodymyr Zelensky évoque certaines « violations » de la Russie. De son côté, Moscou accuse également les forces ukrainiennes d'avoir violé l'accord à plusieurs reprises, mais le président russe Vladimir Poutine reconaît une trêve globalement « respectée par les deux parties »."},{"name":"Le Monde","url":"https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-la-russie-ne-pourra-pas-voler-noel-aux-ukrainiens-affirme-volodymyr-zelensky_6823647_3210.html","title":"EN DIRECT, guerre en Ukraine: la Russie ne pourra pas « voler » Noël aux Ukrainiens, affirme Volodymyr Zelensky","pubDate":"2026-12-24T18:31:33.000Z","excerpt":"Le président ukrainien a fait état d’une situation globalement « calme » à l’occasion du cessez-le-feu de Noël entre Moscou et Kiev, tout en évoquant des « violations » de la Russie. Vladimir Poutine a pour sa part déclaré que la trêve était « respectée par les deux parties » malgré quelques « violations mineures »."},{"name":"Courrier international","url":"https://www.courrierinternational.com/article/geopolitique-la-treve-de-noel-globalement-respectee-par-la-russie-et-l-ukraine_297894","title":"La trêve de Noël “globalement respectée” par la Russie et l’Ukraine","pubDate":"2026-12-25T04:31:25.000Z","excerpt":"La trêve entrée en vigueur mercredi soir en Ukraine a été “globalement respectée” jeudi par Kiev et Moscou, observe la presse internationale. Volodymyr Zelensky et les Européens appellent à une extension du cessez-le-feu mais Vladimir Poutine fait la sourde oreille."}]
+audioFile: "/audio/la-treve-de-noel-en-ukraine-offre-une-occasion-unique-pour-une-pai-9d073bd.mp3"
+featured: false
+generatedBy: rss
+kind: actualité
+---
+
+
